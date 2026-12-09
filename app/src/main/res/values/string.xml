@@ -38,4 +38,5 @@
     <string name="tri_matieres">Tri des matières</string>
     <string name="tri_nom">Par nom</string>
     <string name="tri_taux">Par taux d\'absence</string>
+    <string name="langue">Langue : Français / English</string>
 </resources>

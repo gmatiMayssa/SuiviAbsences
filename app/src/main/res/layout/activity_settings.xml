@@ -49,4 +49,12 @@
             android:minHeight="@dimen/taille_tactile"
             android:text="@string/tri_taux" />
     </RadioGroup>
+
+    <Button
+        android:id="@+id/btnLangue"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/marge"
+        android:minHeight="@dimen/taille_tactile"
+        android:text="@string/langue" />
 </LinearLayout>

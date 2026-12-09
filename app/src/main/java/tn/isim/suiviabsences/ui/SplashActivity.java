@@ -8,6 +8,7 @@ import android.os.Looper;
 import androidx.appcompat.app.AppCompatActivity;
 
 import tn.isim.suiviabsences.databinding.ActivitySplashBinding;
+import tn.isim.suiviabsences.util.Prefs;
 
 public class SplashActivity extends AppCompatActivity {
 
@@ -15,7 +16,7 @@ public class SplashActivity extends AppCompatActivity {
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
-        tn.isim.suiviabsences.util.Prefs.appliquerTheme(this);
+        Prefs.appliquerTheme(this);
         super.onCreate(savedInstanceState);
         ActivitySplashBinding binding = ActivitySplashBinding.inflate(getLayoutInflater());
         setContentView(binding.getRoot());

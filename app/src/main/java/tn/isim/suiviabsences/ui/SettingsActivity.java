@@ -3,6 +3,8 @@ package tn.isim.suiviabsences.ui;
 import android.os.Bundle;
 
 import androidx.appcompat.app.AppCompatActivity;
+import androidx.appcompat.app.AppCompatDelegate;
+import androidx.core.os.LocaleListCompat;
 
 import tn.isim.suiviabsences.R;
 import tn.isim.suiviabsences.databinding.ActivitySettingsBinding;
@@ -34,5 +36,13 @@ public class SettingsActivity extends AppCompatActivity {
                 Prefs.setTri(this,
                         id == R.id.radioTaux
                                 ? Prefs.TRI_TAUX : Prefs.TRI_NOM));
+
+        // Langue FR / EN
+        binding.btnLangue.setOnClickListener(v -> {
+            boolean anglais = getResources().getConfiguration()
+                    .getLocales().get(0).getLanguage().equals("en");
+            AppCompatDelegate.setApplicationLocales(
+                    LocaleListCompat.forLanguageTags(anglais ? "fr" : "en"));
+        });
     }
 }

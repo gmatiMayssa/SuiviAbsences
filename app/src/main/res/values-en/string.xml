@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SuiviAbsences</string>
+    <string name="splash_sous_titre">Track your absences, avoid elimination</string>
+    <string name="titre_matieres">My subjects</string>
+    <string name="aucune_matiere">No subjects. Tap + to add one.</string>
+    <string name="ajouter_matiere">Add a subject</string>
+    <string name="hint_nom">Subject name</string>
+    <string name="hint_seances">Total number of sessions</string>
+    <string name="hint_seuil">Alert threshold (%)</string>
+    <string name="hint_email">Teacher\'s e-mail</string>
+    <string name="enregistrer">Save</string>
+    <string name="supprimer">Delete</string>
+    <string name="annuler">Cancel</string>
+    <string name="erreur_nom">The name is required</string>
+    <string name="erreur_seances">Enter a number of sessions greater than 0</string>
+    <string name="erreur_seuil">The threshold must be between 1 and 100</string>
+    <string name="confirmer_suppression">Delete this subject and all its absences?</string>
+    <string name="taux_absence">Rate: %1$s %%</string>
+    <string name="erreur_email">Invalid e-mail</string>
+    <string name="ajouter_absence">Add an absence</string>
+    <string name="aucune_absence">No absences recorded.</string>
+    <string name="type_seance">Session type</string>
+    <string name="modifier">Edit</string>
+    <string name="modifier_matiere">Edit a subject</string>
+    <string name="alerte_seuil">⚠ Warning: absence threshold reached!</string>
+    <string name="mail">E-mail</string>
+    <string name="partager">Share</string>
+    <string name="email_manquant">No teacher e-mail saved for this subject</string>
+    <string name="objet_mail">Absence justification - %1$s</string>
+    <string name="aucune_app">No app available</string>
+    <string name="bilan_partage">Subject: %1$s\nUnjustified absences: %2$d / %3$d sessions\nAbsence rate: %4$s %%</string>
+    <string name="supprimer_matiere_titre">Delete the subject</string>
+    <string name="supprimer_matiere_message">Do you really want to delete this subject?</string>
+    <string name="supprimer_absence_message">Delete this absence?</string>
+    <string name="oui">Yes</string>
+    <string name="reglages">Settings</string>
+    <string name="theme_sombre">Dark theme</string>
+    <string name="tri_matieres">Sort subjects</string>
+    <string name="tri_nom">By name</string>
+    <string name="tri_taux">By absence rate</string>
+    <string name="langue">Language: English / Français</string>
+</resources>
