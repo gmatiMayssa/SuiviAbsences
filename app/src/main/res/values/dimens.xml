@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="marge">16dp</dimen>
+    <dimen name="marge_petite">8dp</dimen>
+    <dimen name="taille_tactile">48dp</dimen>
+    <dimen name="texte_titre">28sp</dimen>
+    <dimen name="texte_normal">16sp</dimen>
+    <dimen name="texte_petit">13sp</dimen>
+</resources>

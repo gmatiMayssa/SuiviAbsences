@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">SuiviAbsences</string>
+    <string name="splash_sous_titre">Suivez vos absences, évitez l\'élimination</string>
+    <string name="titre_matieres">Mes matières</string>
+    <string name="aucune_matiere">Aucune matière. Appuyez sur + pour en ajouter.</string>
+    <string name="ajouter_matiere">Ajouter une matière</string>
+    <string name="hint_nom">Nom de la matière</string>
+    <string name="hint_seances">Nombre total de séances</string>
+    <string name="hint_seuil">Seuil d\'alerte (%)</string>
+    <string name="hint_email">E-mail de l\'enseignant</string>
+    <string name="enregistrer">Enregistrer</string>
+    <string name="supprimer">Supprimer</string>
+    <string name="annuler">Annuler</string>
+    <string name="erreur_nom">Le nom est obligatoire</string>
+    <string name="erreur_seances">Entrez un nombre de séances supérieur à 0</string>
+    <string name="erreur_seuil">Le seuil doit être entre 1 et 100</string>
+    <string name="confirmer_suppression">Supprimer cette matière et toutes ses absences ?</string>
+    <string name="taux_absence">Taux : %1$s %%</string>
+    <string name="erreur_email">E-mail invalide</string>
+    <string name="ajouter_absence">Ajouter une absence</string>
+    <string name="aucune_absence">Aucune absence enregistrée.</string>
+    <string name="type_seance">Type de séance</string>
+    <string name="modifier">Modifier</string>
+    <string name="modifier_matiere">Modifier une matière</string>
+    <string name="alerte_seuil">⚠ Attention : seuil d\'absence atteint !</string>
+    <string name="mail">Mail</string>
+    <string name="partager">Partager</string>
+    <string name="email_manquant">Aucun e-mail d\'enseignant enregistré pour cette matière</string>
+    <string name="objet_mail">Justification d\'absence - %1$s</string>
+    <string name="aucune_app">Aucune application disponible</string>
+    <string name="bilan_partage">Matière : %1$s\nAbsences non justifiées : %2$d / %3$d séances\nTaux d\'absence : %4$s %%</string>
+    <string name="supprimer_matiere_titre">Supprimer la matière</string>
+    <string name="supprimer_matiere_message">Voulez-vous vraiment supprimer cette matière ?</string>
+    <string name="supprimer_absence_message">Supprimer cette absence ?</string>
+    <string name="oui">Oui</string>
+</resources>
