@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    android:padding="@dimen/marge">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/reglages"
+        android:textColor="@color/primary"
+        android:textSize="@dimen/texte_titre"
+        android:textStyle="bold" />
+
+    <androidx.appcompat.widget.SwitchCompat
+        android:id="@+id/switchSombre"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/marge"
+        android:minHeight="@dimen/taille_tactile"
+        android:text="@string/theme_sombre" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/marge"
+        android:text="@string/tri_matieres"
+        android:textSize="@dimen/texte_normal" />
+
+    <RadioGroup
+        android:id="@+id/radioTri"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <RadioButton
+            android:id="@+id/radioNom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="@dimen/taille_tactile"
+            android:text="@string/tri_nom" />
+
+        <RadioButton
+            android:id="@+id/radioTaux"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="@dimen/taille_tactile"
+            android:text="@string/tri_taux" />
+    </RadioGroup>
+</LinearLayout>

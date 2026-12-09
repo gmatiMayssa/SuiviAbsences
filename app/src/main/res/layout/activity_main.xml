@@ -15,9 +15,21 @@
         android:textColor="@color/primary"
         android:textSize="@dimen/texte_titre"
         android:textStyle="bold"
-        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/btnReglages"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageButton
+        android:id="@+id/btnReglages"
+        android:layout_width="@dimen/taille_tactile"
+        android:layout_height="@dimen/taille_tactile"
+        android:layout_marginEnd="@dimen/marge"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/reglages"
+        android:src="@android:drawable/ic_menu_preferences"
+        app:layout_constraintBottom_toBottomOf="@id/textTitre"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/textTitre" />
 
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/recyclerMatieres"

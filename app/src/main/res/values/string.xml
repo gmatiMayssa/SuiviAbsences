@@ -33,4 +33,9 @@
     <string name="supprimer_matiere_message">Voulez-vous vraiment supprimer cette matière ?</string>
     <string name="supprimer_absence_message">Supprimer cette absence ?</string>
     <string name="oui">Oui</string>
+    <string name="reglages">Réglages</string>
+    <string name="theme_sombre">Thème sombre</string>
+    <string name="tri_matieres">Tri des matières</string>
+    <string name="tri_nom">Par nom</string>
+    <string name="tri_taux">Par taux d\'absence</string>
 </resources>

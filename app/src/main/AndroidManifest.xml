@@ -33,6 +33,10 @@
         <activity
             android:name=".ui.DetailMatiereActivity"
             android:exported="false" />
+        <activity
+            android:name=".ui.SettingsActivity"
+            android:exported="false" />
+
     </application>
 
 </manifest>
